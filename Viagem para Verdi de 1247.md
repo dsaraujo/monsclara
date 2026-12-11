@@ -6,7 +6,7 @@ Aqui está a versão final e integrada da preparação da sessão de hoje, amarr
 
 A rota terrestre dura 10 dias: descendo de Mons Clara pelas gargantas de Castellane, cruzando Lorgues, as planícies até Arles, passando por Aix e chegando à Casa Mercere em **Avignon**.
 
-  
+
 
 León encara a viagem como seu trampolim pessoal na Casa Mercere. Ele quer provar que é mais do que um estafeta comum e busca qualquer atalho ou vantagem política — mesmo que isso coloque Spatha em situações delicadas.
 
@@ -161,16 +161,9 @@ Verdi não tem muralhas; sua força sempre esteve na magia e no isolamento. Mas,
 
 Na oficina de Theron, o mestre prepara o cadinho alquímico para iniciar Spatha no Mistério de _Reforging Enchanted Items_:
 
-  
+- Spatha deve colocar seu próprio item encantado menor no fogo enquanto Theron conduz o ritual, ensinando os segredos de **reparar itens quebrados**, **dobrar a capacidade de _vis_ de um receptáculo** e **fundir itens falhos de volta em _vis_ bruto**
 
-- Spatha deve colocar seu próprio item encantado menor no fogo enquanto Theron conduz o ritual, ensinando os segredos de **reparar itens quebrados**, **dobrar a capacidade de _vis_ de um receptáculo** e **fundir itens falhos de volta em _vis_ bruto**.
-    
-      
-    
 - _(Nota de Regras — Mystery Cults p. 125: A iniciação exige um Script Score adequado e o cumprimento da Provação/Sacrifício, concedendo a Virtude Maior/Menor correspondente para reforjar itens)._
-    
-      
-    
 
 ### O Gancho de Encerramento da Sessão
 
