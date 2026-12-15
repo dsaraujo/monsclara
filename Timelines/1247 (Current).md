@@ -40,7 +40,7 @@
 - Visita à Nice para encontrar Ahmed
 	- Ahmed promete destruir barcos franceses e causar problemas em Cipre.
 	- Barco de Ahmed: Fraexinetum Novicius
-	- Conteúdo do Baú:
+	- Conteúdo do Baú [[Pilhagem de Mons Clara]]
 		- Ledger da Biblioteca
 		- Itens: Anel / Medalhão / Candelabro
 		- Cinco livros
